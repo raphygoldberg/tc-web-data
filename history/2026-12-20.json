@@ -1,0 +1,182 @@
+{
+  "updatedAt": "2026-12-23T16:45:00Z",
+  "source": "Seed copied by hand from this week's newsletter data; the weekly job replaces it",
+  "weekOf": "2026-12-20",
+  "times": {
+    "weekday": [
+      {
+        "name": "Shacharis",
+        "time": "06:45"
+      },
+      {
+        "name": "Mincha",
+        "time": "15:40"
+      },
+      {
+        "name": "Maariv",
+        "time": "21:00",
+        "note": "Mondays and Thursdays"
+      }
+    ],
+    "friday": [
+      {
+        "name": "Shacharis",
+        "time": "08:00",
+        "note": "Bank Holiday"
+      },
+      {
+        "name": "Candle lighting",
+        "time": "15:40",
+        "info": true
+      },
+      {
+        "name": "Mincha & Kabbolos Shabbos",
+        "time": "15:40"
+      }
+    ],
+    "shabbos": [
+      {
+        "name": "Shacharis, then Kiddush",
+        "time": "09:00"
+      },
+      {
+        "name": "Youth Minyan",
+        "time": "09:30"
+      },
+      {
+        "name": "Mincha, then Seudah Shlishis",
+        "time": "15:36"
+      },
+      {
+        "name": "Maariv & Motzei Shabbos",
+        "time": "16:51"
+      },
+      {
+        "name": "Avos u'Bonim",
+        "time": "17:50"
+      }
+    ],
+    "sunday": [
+      {
+        "name": "Shacharis",
+        "time": "08:00",
+        "note": "Asara B'Teves"
+      },
+      {
+        "name": "Mincha",
+        "time": "15:30"
+      }
+    ]
+  },
+  "byDate": {
+    "2026-12-20": [
+      {
+        "name": "Shacharis",
+        "time": "08:00",
+        "note": "Asara B'Teves"
+      },
+      {
+        "name": "Mincha",
+        "time": "15:30"
+      }
+    ],
+    "2026-12-21": [
+      {
+        "name": "Shacharis",
+        "time": "06:45",
+        "note": "Tallis 06:48"
+      },
+      {
+        "name": "Mincha",
+        "time": "15:40"
+      },
+      {
+        "name": "Maariv",
+        "time": "21:00"
+      }
+    ],
+    "2026-12-22": [
+      {
+        "name": "Shacharis",
+        "time": "06:45",
+        "note": "Tallis 06:48"
+      },
+      {
+        "name": "Mincha",
+        "time": "15:40"
+      }
+    ],
+    "2026-12-23": [
+      {
+        "name": "Shacharis",
+        "time": "06:45",
+        "note": "Tallis 06:49"
+      },
+      {
+        "name": "Mincha",
+        "time": "15:40"
+      }
+    ],
+    "2026-12-24": [
+      {
+        "name": "Shacharis",
+        "time": "06:45",
+        "note": "Tallis 06:49"
+      },
+      {
+        "name": "Mincha",
+        "time": "15:40"
+      },
+      {
+        "name": "Maariv",
+        "time": "21:00"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "name": "Shacharis",
+        "time": "08:00",
+        "note": "Bank Holiday"
+      },
+      {
+        "name": "Candle lighting",
+        "time": "15:40",
+        "info": true
+      },
+      {
+        "name": "Mincha & Kabbolos Shabbos",
+        "time": "15:40"
+      }
+    ]
+  },
+  "candleLighting": "15:40",
+  "candleLightingDate": "2026-12-25",
+  "shabbosDate": "2026-12-19",
+  "announcements": [
+    {
+      "id": "2026-12-mazel-1",
+      "title": "Mazel Tov",
+      "body": "Suzanne and Mark Asherson on the forthcoming marriage of their daughter Devorah to Eli Russell.",
+      "until": "2026-12-26"
+    },
+    {
+      "id": "2026-12-mazel-2",
+      "title": "Mazel Tov",
+      "body": "Estee and Avi Barr on their 25th wedding anniversary.",
+      "until": "2026-12-26"
+    },
+    {
+      "id": "2026-12-welcome",
+      "title": "Welcome to our new members",
+      "body": "Yoni and Tali Benarroch, Sophie Dunoff, and Benjy and Tamara Kramer.",
+      "until": "2026-12-26"
+    },
+    {
+      "id": "2026-12-rav-away",
+      "title": "The Rav is away",
+      "body": "28 December to 5 January inclusive. More details to follow.",
+      "until": "2027-01-05"
+    }
+  ],
+  "events": []
+}
