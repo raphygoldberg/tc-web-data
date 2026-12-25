@@ -1,0 +1,193 @@
+{
+  "updatedAt": "2026-12-25T12:24:53Z",
+  "source": "Toras Chaim newsletter issue #32 (26 December 2026), read automatically",
+  "weekOf": "2026-12-27",
+  "times": {
+    "weekday": [
+      {
+        "name": "Shacharis",
+        "time": "07:45"
+      },
+      {
+        "name": "Mincha & Maariv",
+        "time": "15:45"
+      }
+    ],
+    "friday": [
+      {
+        "name": "Shacharis",
+        "time": "08:00",
+        "note": "Bank Holiday"
+      },
+      {
+        "name": "Candle lighting",
+        "time": "15:46",
+        "info": true
+      },
+      {
+        "name": "Mincha & Kabbolos Shabbos",
+        "time": "15:46"
+      }
+    ],
+    "shabbos": [
+      {
+        "name": "Shacharis, then Kiddush",
+        "time": "09:00"
+      },
+      {
+        "name": "Youth Minyan",
+        "time": "09:30"
+      },
+      {
+        "name": "Mincha, then Seudah Shlishis",
+        "time": "15:40"
+      },
+      {
+        "name": "Maariv & Motzei Shabbos",
+        "time": "16:55"
+      },
+      {
+        "name": "Avos u'Bonim",
+        "time": "17:55"
+      }
+    ],
+    "sunday": [
+      {
+        "name": "Shacharis",
+        "time": "08:00"
+      },
+      {
+        "name": "Mincha & Maariv",
+        "time": "15:45"
+      }
+    ]
+  },
+  "byDate": {
+    "2026-12-27": [
+      {
+        "name": "Shacharis",
+        "time": "08:00",
+        "note": "Followed by the Special Men's Winter Learning Programme and breakfast"
+      },
+      {
+        "name": "Mincha & Maariv",
+        "time": "15:45"
+      }
+    ],
+    "2026-12-28": [
+      {
+        "name": "Shacharis",
+        "time": "08:00",
+        "note": "Bank Holiday"
+      },
+      {
+        "name": "Mincha & Maariv",
+        "time": "15:45"
+      }
+    ],
+    "2026-12-29": [
+      {
+        "name": "Shacharis",
+        "time": "07:45"
+      },
+      {
+        "name": "Mincha & Maariv",
+        "time": "15:45"
+      }
+    ],
+    "2026-12-30": [
+      {
+        "name": "Shacharis",
+        "time": "07:45"
+      },
+      {
+        "name": "Mincha & Maariv",
+        "time": "15:45"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "name": "Shacharis",
+        "time": "07:45"
+      },
+      {
+        "name": "Mincha & Maariv",
+        "time": "15:45"
+      }
+    ],
+    "2027-01-01": [
+      {
+        "name": "Shacharis",
+        "time": "08:00",
+        "note": "Bank Holiday"
+      },
+      {
+        "name": "Candle lighting",
+        "time": "15:46",
+        "info": true
+      },
+      {
+        "name": "Mincha & Kabbolos Shabbos",
+        "time": "15:46"
+      }
+    ]
+  },
+  "candleLighting": "15:46",
+  "candleLightingDate": "2027-01-01",
+  "shabbosDate": "2026-12-26",
+  "parsha": "Vayechi",
+  "announcements": [
+    {
+      "id": "2026-12-27-mazel-1",
+      "title": "Mazel Tov",
+      "body": "Suzanne and Mark Asherson on the recent marriage of their daughter Devorah to Eli Russell.",
+      "until": "2027-01-02"
+    },
+    {
+      "id": "2026-12-27-mazel-2",
+      "title": "Mazel Tov",
+      "body": "Ruth Wagner on her recent marriage to Julian Low.",
+      "until": "2027-01-02"
+    },
+    {
+      "id": "2026-12-27-yahrzeits",
+      "title": "Yahrzeits",
+      "body": "Wayne Birnbaum on the yahrzeit of his mother on 19 Teves. Rivka Persoff on the yahrzeit of her mother on 21 Teves.",
+      "until": "2027-01-02"
+    },
+    {
+      "id": "2026-12-27-kiddush",
+      "title": "Kiddush",
+      "body": "Kiddush this Shabbos is sponsored by Mr Epstein on the occasion of his birthday.",
+      "until": "2026-12-26"
+    },
+    {
+      "id": "2026-12-27-minyanim",
+      "title": "Please attend minyonim",
+      "body": "Please make extra effort to attend minyonim, especially in the afternoon, as people are away.",
+      "until": "2027-01-02"
+    },
+    {
+      "id": "2026-12-rav-away",
+      "title": "The Rav is away",
+      "body": "28 December to 5 January inclusive. During the Rav's leave, shailos can be sent by text message; advice on where to take any physical shailos will also be given.",
+      "until": "2027-01-05"
+    },
+    {
+      "id": "2026-12-27-shiurim",
+      "title": "Regular shiurim recommence",
+      "body": "Regular shiurim recommence on Monday 11 January 2027. The Ladies' Shiur resumes in January 2027; details to follow.",
+      "until": "2027-01-11"
+    }
+  ],
+  "events": [
+    {
+      "title": "Special Men's Winter Learning Programme and Breakfast",
+      "date": "2026-12-27",
+      "time": "08:00",
+      "location": "Toras Chaim",
+      "description": "\"The Assimilation Calendar: Time for Jews to find new dates?\" 08:00 Shacharis; 08:45 bagel breakfast; 09:00 shiur of the sugya with the Rav; 09:20 chevrusa/chabura; 10:00 siyum shiur; 10:15 finish.",
+      "registration": false
+    }
+  ]
+}
